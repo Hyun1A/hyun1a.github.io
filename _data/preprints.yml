@@ -17,9 +17,13 @@
   authors: "D. U. Kang\\*, S. Lim\\*, J. Cho, **B. H. Lee**, K. Lee, S. Y. Chun"
   venue: Under review, 2026
 
-- title: "Speculative Encoding for Efficient Gigapixel Whole Slide Image Analysis"
+- title: "FlashPath: Proxy-Guided Patch Sampling for Efficient Inference of Pre-trained Whole-Slide Image Models"
   authors: "H. Seo\\*, H. Bae\\*, **B. H. Lee**\\*, J. Cho, J. Lee, J. H. Jang, H. Kim, S. Y. Jeon, Y. Kim, S. Y. Chun"
-  venue: "2026"
+  venue: Under review, 2026
+
+- title: "Seen but Not Bound: Dissecting Instruction Binding in a World-Model-Based VLA Policy"
+  authors: "H. Kim, **B. H. Lee**, J. Cho, S. Y. Chun"
+  venue: Under review, 2026
 
 - title: "HyperCLOVA X 8B Omni"
   authors: "HyperCLOVA X Team, NAVER Cloud (including **B. H. Lee**)"
