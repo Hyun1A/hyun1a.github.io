@@ -1,3 +1,31 @@
+- id: mosar
+  title: "Multi-student On-Policy Self-Distillation with Alternating Reinforcement Learning for Robust Vision-Language-Action Models"
+  venue: ICLR, 2027 (Accepted)
+  pdf: https://openreview.net/forum?id=CPKW5mrvKb
+  image: mosar_thumbnail.png
+  description: "Makes VLA policies robust to prompt variation by distilling a high-performing prompt's actions into semantically equivalent student prompts, alternated with RL; validated on RoboLab, REALM, and a real Franka robot."
+  authors:
+    - hykim*
+    - bhlee*
+    - jhcho
+    - jpark
+    - yhseo
+    - yhhwang
+    - dishin
+    - sychun
+
+- id: s3opsd
+  title: "S<sup>3</sup>-OPSD: Sparse, Stable and Speedy On-Policy Self-Distillation"
+  venue: ICLR, 2027 (Accepted)
+  pdf: https://openreview.net/forum?id=8gRfzWnWMZ
+  image: s3opsd_thumbnail.png
+  description: "Sparse, stable, and fast on-policy self-distillation for LLM reasoning via state selection, SGD-driven sparse updates, and target smoothing, training up to 13× faster than GRPO."
+  authors:
+    - hgseo*
+    - bhlee*
+    - mhoh
+    - sychun
+
 - id: dcat
   title: "Strong Helps Weak: Directional Cross-Modal Alignment Transfer in Multi-modal LLMs"
   venue: NeurIPS, 2026

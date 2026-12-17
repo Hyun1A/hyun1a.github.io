@@ -11,15 +11,7 @@
 
 - title: "Hyperbolic Vision-Language Model for Pathological Patch-Slide Representation"
   authors: "**B. H. Lee**\\*, J. H. Jang\\*, Y. Kim, H. Kim, S. Y. Jeon, J. Cho, J. Lee, H. Seo, H. Bae, S. Y. Chun"
-  venue: Under review, 2026
-
-- title: "Multi-student On-Policy Self-Distillation with Alternating Reinforcement Learning for Robust Vision-Language-Action Models"
-  authors: "H. Kim\\*, **B. H. Lee**\\*, J. Cho, J. Park, Y. Seo, Y. Hwang, D. Shin, S. Y. Chun"
-  venue: Under review, 2026
-
-- title: "S<sup>3</sup>-OPSD: Sparse, Stable and Speedy On-Policy Self-Distillation"
-  authors: "H. Seo\\*, **B. H. Lee**\\*, M. Oh, S. Y. Chun"
-  venue: Under review, 2026
+  venue: Preprint, 2026
 
 - title: "RePath: Zero-Shot Whole-Slide Tumor Segmentation via Intra-Slide Relational Affinity"
   authors: "D. U. Kang\\*, S. Lim\\*, J. Cho, **B. H. Lee**, K. Lee, S. Y. Chun"
